@@ -1,0 +1,57 @@
+{
+  "section": {
+    "title": "第2章：ポストフロップ戦略",
+    "description": "フロップ以降の戦略を学びます",
+    "order": 2
+  },
+  "quizzes": [
+    {
+      "sectionId": 2,
+      "category": "フロップ戦略",
+      "difficulty": "medium",
+      "stackDepth": 100,
+      "numPlayers": 9,
+      "heroPosition": "BTN",
+      "situationText": "ハイローラー、9人テーブル、スタック100BB。あなたはBTN。プリフロップでレイズ、SBがコール。フロップ: 2♠3♥5♦",
+      "heroHand": "A♠K♠",
+      "options": [
+        {
+          "id": 1,
+          "text": "ベット"
+        },
+        {
+          "id": 2,
+          "text": "チェック"
+        }
+      ],
+      "correctOptionId": 1,
+      "explanation": "A♠K♠はハイカードですが、フロップはあなたのレンジに有利です。ベットしてポットを奪いましょう。"
+    },
+    {
+      "sectionId": 2,
+      "category": "フロップ戦略",
+      "difficulty": "hard",
+      "stackDepth": 100,
+      "numPlayers": 9,
+      "heroPosition": "BB",
+      "situationText": "ハイローラー、9人テーブル、スタック100BB。あなたはBB。BTNがレイズ、あなたがコール。フロップ: K♠Q♥J♦",
+      "heroHand": "9♠9♦",
+      "options": [
+        {
+          "id": 1,
+          "text": "チェック・コール"
+        },
+        {
+          "id": 2,
+          "text": "チェック・フォールド"
+        },
+        {
+          "id": 3,
+          "text": "チェック・レイズ"
+        }
+      ],
+      "correctOptionId": 2,
+      "explanation": "このボードはあなたのハンドに非常に悪いです。99はミドルペアですが、K、Q、Jに負けています。チェック・フォールドが最善です。"
+    }
+  ]
+}

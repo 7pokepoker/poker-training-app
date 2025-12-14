@@ -1,0 +1,21 @@
+# Node.js
+node_modules/
+dist/
+.env
+.DS_Store
+
+# Generated files from my session
+quiz_data_converter_v2.py
+quiz_data_converter_v3.py
+quiz_data_converter_v4.py
+quizzes.json
+quizzes_1-1.json
+quizzes_1-1_first20.json
+quizzes_1-1_remaining80.json
+quizzes_1-1_last20.json
+import_first_20.ts
+import_remaining_80.ts
+import_last_20.ts
+
+# Temporary files I've created
+pasted_content.txt
